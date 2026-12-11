@@ -17,8 +17,7 @@ public:
                 else high = mid-1;
             }
        }
-       if(nums[mid]!=target) return -1;
-       return mid;
+       return -1;
     }
     
 };
