@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/parthjaina2107/Leet/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/parthjaina2107/Leet/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/parthjaina2107/Leet/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/parthjaina2107/Leet/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/parthjaina2107/Leet/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/parthjaina2107/Leet/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/parthjaina2107/Leet/tree/master/0258-add-digits) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/parthjaina2107/Leet/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/parthjaina2107/Leet/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/parthjaina2107/Leet/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/parthjaina2107/Leet/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/parthjaina2107/Leet/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/parthjaina2107/Leet/tree/master/0162-find-peak-element) |
 ## Simulation
@@ -271,4 +273,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/parthjaina2107/Leet/tree/master/0104-maximum-depth-of-binary-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/parthjaina2107/Leet/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
