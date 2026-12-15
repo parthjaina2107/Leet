@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/parthjaina2107/Leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/parthjaina2107/Leet/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/parthjaina2107/Leet/tree/master/0283-move-zeroes) |
+| [0875-koko-eating-bananas](https://github.com/parthjaina2107/Leet/tree/master/0875-koko-eating-bananas) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/parthjaina2107/Leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/parthjaina2107/Leet/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/parthjaina2107/Leet/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/parthjaina2107/Leet/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0875-koko-eating-bananas](https://github.com/parthjaina2107/Leet/tree/master/0875-koko-eating-bananas) |
 ## Simulation
 |  |
 | ------- |
