@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/parthjaina2107/Leet/tree/master/0445-add-two-numbers-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/parthjaina2107/Leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/parthjaina2107/Leet/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3894-traffic-signal-color](https://github.com/parthjaina2107/Leet/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/parthjaina2107/Leet/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/parthjaina2107/Leet/tree/master/0402-remove-k-digits) |
 | [2716-minimize-string-length](https://github.com/parthjaina2107/Leet/tree/master/2716-minimize-string-length) |
+| [3894-traffic-signal-color](https://github.com/parthjaina2107/Leet/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/parthjaina2107/Leet/tree/master/0258-add-digits) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/parthjaina2107/Leet/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/parthjaina2107/Leet/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3894-traffic-signal-color](https://github.com/parthjaina2107/Leet/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
